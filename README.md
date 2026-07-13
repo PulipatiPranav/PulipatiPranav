@@ -30,7 +30,7 @@ Three things I've noticed shipping real systems:
 
 ## Hypothesis → Action
 
-### [AgentDebuggerEnv](https://github.com/PulipatiPranav) — teach an LLM to debug like an engineer, not autocomplete
+### [AgentDebuggerEnv](https://github.com/PulipatiPranav/AgentDebuggerEnv) — teach an LLM to debug like an engineer, not autocomplete
 
 **Grand Finalist, Meta AI Hackathon 2026** — top 2,000 of 72,000+ developers, judged by Meta, Hugging Face and PyTorch.
 
@@ -44,7 +44,7 @@ An RL environment where LLMs learn to debug code through a structured **Observat
 
 ---
 
-### [JoyVerse](https://github.com/PulipatiPranav) — adaptive literacy platform for children with dyslexia, **in live clinical pilot**
+### [JoyVerse](https://github.com/PulipatiPranav/Joyverse_Pilot) — adaptive literacy platform for children with dyslexia, **in live clinical pilot**
 
 Not a hackathon demo. Piloting at Unique Intelligence Child Development Centre (Hyderabad), demonstrated three times to **NIEPID** (national institute, Govt. of India) and officially to **CDAC**.
 
@@ -57,7 +57,7 @@ Not a hackathon demo. Piloting at Unique Intelligence Child Development Centre (
 
 ---
 
-### [IntellInspect](https://github.com/PulipatiPranav) — defect detection when the data refuses to cooperate
+### [IntellInspect](https://intellispect.vercel.app/) — defect detection when the data refuses to cooperate
 
 Faced a brutal 320-vs-120 class imbalance. Instead of resampling tricks, built a **Stable Diffusion augmentation pipeline** that generated 2,000+ synthetic defect images, then fine-tuned a **Vision Transformer to 90% accuracy** — deployed containerized, with real-time defect heatmap overlays.
 
@@ -96,5 +96,5 @@ ops         Docker · Kubernetes · GitHub Actions CI/CD · AWS · GCP · Linux 
 ```text
 [status] reachable
 [email]  pranavpulipatix@gmail.com
-[web]    linkedin.com/in/pranavpulipati
+[web]    [linkedin.com/in/pranavpulipati](url)
 ```
